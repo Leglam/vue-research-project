@@ -5,7 +5,7 @@ export const useHelloWorld = (app: App) => {
   const show = (msg: string) => {
     const container = document.createElement("div");
     document.body.appendChild(container);
-
+    
     const cleanup = () => {
       render(null, container);
       container.remove();
